@@ -1,0 +1,3 @@
+# Shows the "Sponsor" button on every public repo in the CarterCole org
+# that has no FUNDING.yml of its own.
+github: [neopunisher]
